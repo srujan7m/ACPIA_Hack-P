@@ -1,0 +1,560 @@
+{
+  "11": {
+    "status": "OK",
+    "elapsed": 24.42,
+    "finding_id": "F-11-2E40B110",
+    "title": "Evidence integrity verified",
+    "confidence": 0.95,
+    "data_keys": [
+      "raw_analysis"
+    ],
+    "model_version": "nvidia/nvidia-nemotron-nano-9b-v2"
+  },
+  "7": {
+    "status": "OK",
+    "elapsed": 2.43,
+    "finding_id": "F-7-7D68FE60",
+    "title": "Device: Galaxy S24",
+    "confidence": 0.92,
+    "data_keys": [
+      "device_info",
+      "root_status",
+      "developer_options",
+      "securityconcerns",
+      "confidence"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "8": {
+    "status": "OK",
+    "elapsed": 1.43,
+    "finding_id": "F-8-305B1915",
+    "title": "Analyzed 2 apps",
+    "confidence": 0.96,
+    "data_keys": [
+      "total_apps",
+      "app_categories",
+      "suspicious_apps",
+      "recent_installs",
+      "hidden_apps"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "9": {
+    "status": "OK",
+    "elapsed": 2.75,
+    "finding_id": "F-9-E7AE4653",
+    "title": "File system analysis complete",
+    "confidence": 0.6,
+    "data_keys": [
+      "directory_tree",
+      "recent_files",
+      "hidden_files",
+      "suspicious_files",
+      "media_files"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "10": {
+    "status": "OK",
+    "elapsed": 1.32,
+    "finding_id": "F-10-4D524856",
+    "title": "Metadata analysis complete",
+    "confidence": 0.92,
+    "data_keys": [
+      "metadata_summary",
+      "gps_locations",
+      "timeline",
+      "device_fingerprints",
+      "anomalies"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "12": {
+    "status": "OK",
+    "elapsed": 1.42,
+    "finding_id": "F-12-65A24D66",
+    "title": "Analyzed 1 SMS messages",
+    "confidence": 0.0,
+    "data_keys": [
+      "total_messages",
+      "threat_level",
+      "threats",
+      "entities",
+      "conversation_threads"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "14": {
+    "status": "OK",
+    "elapsed": 1.58,
+    "finding_id": "F-14-7D2A90C8",
+    "title": "Analyzed 1 contacts",
+    "confidence": 0.1,
+    "data_keys": [
+      "total_contacts",
+      "suspicious_contacts",
+      "recent_contacts",
+      "high_activity_contacts",
+      "unknown_numbers"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "18": {
+    "status": "OK",
+    "elapsed": 1.03,
+    "finding_id": "F-18-50C034D8",
+    "title": "Email analysis complete",
+    "confidence": 0.1,
+    "data_keys": [
+      "total_emails",
+      "suspicious_emails",
+      "authentication_results",
+      "attachment_analysis",
+      "url_analysis"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "19": {
+    "status": "OK",
+    "elapsed": 2.95,
+    "finding_id": "F-19-EFABB0F5",
+    "title": "Image forensics complete",
+    "confidence": 0.0,
+    "data_keys": [
+      "total_images",
+      "content_classification",
+      "suspicious_images",
+      "metadata_summary",
+      "manipulation_detected"
+    ],
+    "model_version": "nvidia/nemotron-nano-12b-v2-vl"
+  },
+  "20": {
+    "status": "OK",
+    "elapsed": 5.03,
+    "finding_id": "F-20-97F1A970",
+    "title": "OCR analysis complete",
+    "confidence": 0.8,
+    "data_keys": [
+      "raw_analysis"
+    ],
+    "model_version": "nvidia/nemotron-nano-12b-v2-vl"
+  },
+  "21": {
+    "status": "OK",
+    "elapsed": 4.44,
+    "finding_id": "F-21-C36F6303",
+    "title": "Video analysis complete",
+    "confidence": 0.8,
+    "data_keys": [
+      "raw_analysis"
+    ],
+    "model_version": "nvidia/nemotron-nano-12b-v2-vl"
+  },
+  "24": {
+    "status": "OK",
+    "elapsed": 2.4,
+    "finding_id": "F-24-A39A07B2",
+    "title": "Synthetic media analysis complete",
+    "confidence": 0.0,
+    "data_keys": [
+      "total_media",
+      "synthetic_detected",
+      "deepfake_videos",
+      "ai_generated_images",
+      "cloned_audio"
+    ],
+    "model_version": "nvidia/nemotron-nano-12b-v2-vl"
+  },
+  "25": {
+    "status": "OK",
+    "elapsed": 0.92,
+    "finding_id": "F-25-CDBC91FE",
+    "title": "Browser analysis complete",
+    "confidence": 0.1,
+    "data_keys": [
+      "total_browsing_entries",
+      "website_categories",
+      "suspicious_sites",
+      "search_queries",
+      "download_history"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "26": {
+    "status": "OK",
+    "elapsed": 2.76,
+    "finding_id": "F-26-DCDB255D",
+    "title": "Search intent analysis complete",
+    "confidence": 0.92,
+    "data_keys": [
+      "total_searches",
+      "concerning_searches",
+      "search_categories",
+      "search_patterns",
+      "entity_searches"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "27": {
+    "status": "OK",
+    "elapsed": 2.48,
+    "finding_id": "F-27-7A7859D6",
+    "title": "Location analysis complete",
+    "confidence": 0.3,
+    "data_keys": [
+      "total_locations",
+      "location_categories",
+      "frequent_locations",
+      "unusual_locations",
+      "location_patterns"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "38": {
+    "status": "OK",
+    "elapsed": 3.19,
+    "finding_id": "F-38-90A164EC",
+    "title": "Security analysis complete",
+    "confidence": 0.8,
+    "data_keys": [
+      "device_security_status",
+      "root_status",
+      "security_apps",
+      "privacy_tools",
+      "developer_options"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "39": {
+    "status": "OK",
+    "elapsed": 2.59,
+    "finding_id": "F-39-43B54C82",
+    "title": "Network forensics complete",
+    "confidence": 0.9,
+    "data_keys": [
+      "wifi_history",
+      "vpn_status",
+      "dns_queries",
+      "network_patterns",
+      "connected_devices"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "40": {
+    "status": "OK",
+    "elapsed": 4.25,
+    "finding_id": "F-40-FF868901",
+    "title": "App behavior analysis complete",
+    "confidence": 0.6,
+    "data_keys": [
+      "app_communication",
+      "background_apps",
+      "data_sharing",
+      "installation_timeline",
+      "hidden_apps"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "42": {
+    "status": "OK",
+    "elapsed": 9.52,
+    "finding_id": "F-42-B74843BE",
+    "title": "Recovered 1 items",
+    "confidence": 0.7,
+    "data_keys": [
+      "recovered_items",
+      "recovery_sources",
+      "deletion_evidence",
+      "wipe_indicators",
+      "recovery_confidence"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "43": {
+    "status": "OK",
+    "elapsed": 2.15,
+    "finding_id": "F-43-DE56D4C1",
+    "title": "Analyzed 1 APKs",
+    "confidence": 0.9,
+    "data_keys": [
+      "total_apps",
+      "suspicious_apps",
+      "spyware_detected",
+      "hidden_apps",
+      "permission_analysis"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "13": {
+    "status": "OK",
+    "elapsed": 3.28,
+    "finding_id": "F-13-9862B1AC",
+    "title": "Call pattern analysis complete",
+    "confidence": 0.2,
+    "data_keys": [
+      "total_calls",
+      "call_patterns",
+      "suspicious_patterns",
+      "high_frequency_contacts",
+      "unusual_timing"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "15": {
+    "status": "OK",
+    "elapsed": 2.28,
+    "finding_id": "F-15-10F3991B",
+    "title": "Messaging apps analysis complete",
+    "confidence": 0.92,
+    "data_keys": [
+      "platforms_analyzed",
+      "total_messages",
+      "threat_level",
+      "grooming_indicators",
+      "media_shared"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "16": {
+    "status": "OK",
+    "elapsed": 1.66,
+    "finding_id": "F-16-46965F88",
+    "title": "Conversation analysis complete",
+    "confidence": 0.2,
+    "data_keys": [
+      "conversation_threads",
+      "tone_shifts",
+      "power_dynamics",
+      "topic_analysis",
+      "emotional_patterns"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "17": {
+    "status": "OK",
+    "elapsed": 1.69,
+    "finding_id": "F-17-A0712F9E",
+    "title": "Language analysis complete",
+    "confidence": 0.99,
+    "data_keys": [
+      "original_language",
+      "translated_text",
+      "cultural_notes",
+      "sentiment",
+      "code_switching"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "22": {
+    "status": "OK",
+    "elapsed": 2.73,
+    "finding_id": "F-22-992CB418",
+    "title": "Audio transcription complete",
+    "confidence": 0.92,
+    "data_keys": [
+      "total_audio_files",
+      "transcriptions",
+      "language_detection",
+      "speaker_count",
+      "content_analysis"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "23": {
+    "status": "OK",
+    "elapsed": 4.11,
+    "finding_id": "F-23-B5AF4ED9",
+    "title": "Speaker analysis complete",
+    "confidence": 0.9,
+    "data_keys": [
+      "total_speakers",
+      "speaker_profiles",
+      "conversation_dynamics",
+      "speaker_matching",
+      "dominant_speakers"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "28": {
+    "status": "OK",
+    "elapsed": 4.01,
+    "finding_id": "F-28-876D3F9F",
+    "title": "Activity pattern analysis complete",
+    "confidence": 0.85,
+    "data_keys": [
+      "baseline_pattern",
+      "deviations",
+      "correlations",
+      "activity_gaps",
+      "risk_signals"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "44": {
+    "status": "OK",
+    "elapsed": 1.06,
+    "finding_id": "F-44-4226D983",
+    "title": "Voice assistant analysis complete",
+    "confidence": 0.8,
+    "data_keys": [
+      "total_voice_commands",
+      "voice_commands",
+      "recordings_found",
+      "suspicious_patterns",
+      "entities_mentioned"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "29": {
+    "status": "OK",
+    "elapsed": 2.02,
+    "finding_id": "F-29-A4275474",
+    "title": "Extracted 0 entities",
+    "confidence": 0.0,
+    "data_keys": [
+      "entities",
+      "entity_count",
+      "high_confidence_entities",
+      "ambiguous_entities",
+      "source_agents"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "30": {
+    "status": "OK",
+    "elapsed": 1.73,
+    "finding_id": "F-30-A36C27F0",
+    "title": "Resolved to 0 canonical entities",
+    "confidence": 1.0,
+    "data_keys": [
+      "total_entities",
+      "merged_groups",
+      "canonical_entities",
+      "resolution_confidence",
+      "unresolved_ambiguities"
+    ],
+    "model_version": "nvidia/nemotron-3-super-120b-a12b"
+  },
+  "31": {
+    "status": "OK",
+    "elapsed": 4.59,
+    "finding_id": "F-31-4D81FE8F",
+    "title": "Created 0 nodes, 0 edges in Neo4j",
+    "confidence": 0.92,
+    "data_keys": [
+      "nodes_created",
+      "edges_created",
+      "ontology_classes",
+      "high_confidence_relationships",
+      "relationship_patterns"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "32": {
+    "status": "OK",
+    "elapsed": 4.07,
+    "finding_id": "F-32-50C4EAE0",
+    "title": "Found 0 correlations",
+    "confidence": 0.0,
+    "data_keys": [
+      "correlations_found",
+      "temporal_correlations",
+      "entity_correlations",
+      "behavioral_correlations",
+      "contradictions"
+    ],
+    "model_version": "nvidia/nemotron-3-super-120b-a12b"
+  },
+  "33": {
+    "status": "OK",
+    "elapsed": 2.12,
+    "finding_id": "F-33-C631EEBB",
+    "title": "Timeline with 0 events",
+    "confidence": 0.0,
+    "data_keys": [
+      "total_events",
+      "timeline",
+      "event_gaps",
+      "event_clusters",
+      "critical_events"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "34": {
+    "status": "OK",
+    "elapsed": 1.21,
+    "finding_id": "F-34-80BAA58F",
+    "title": "Detected 0 anomalies",
+    "confidence": 1.0,
+    "data_keys": [
+      "total_anomalies",
+      "anomalies",
+      "anomaly_clusters",
+      "baseline_comparison",
+      "temporal_patterns"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "35": {
+    "status": "OK",
+    "elapsed": 2.39,
+    "finding_id": "F-35-87A86EC4",
+    "title": "Risk Score: 0/100 (low)",
+    "confidence": 0.2,
+    "data_keys": [
+      "risk_score",
+      "risk_level",
+      "justification",
+      "immediate_actions",
+      "evidence_summary"
+    ],
+    "model_version": "nvidia/nemotron-3-super-120b-a12b"
+  },
+  "36": {
+    "status": "OK",
+    "elapsed": 9.16,
+    "finding_id": "F-36-E3D312DD",
+    "title": "Identified 10 gaps",
+    "confidence": 0.85,
+    "data_keys": [
+      "missing_evidence",
+      "external_data_needs",
+      "draft_emails",
+      "priority_ranking",
+      "legal_basis"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  "37": {
+    "status": "OK",
+    "elapsed": 10.02,
+    "finding_id": "F-37-CDBA1240",
+    "title": "Investigation Report Generated",
+    "confidence": 0.0,
+    "data_keys": [
+      "report_id",
+      "report_type",
+      "sections",
+      "executive_summary",
+      "key_findings"
+    ],
+    "model_version": "nvidia/nemotron-3-super-120b-a12b"
+  },
+  "45": {
+    "status": "OK",
+    "elapsed": 15.55,
+    "finding_id": "F-45-F3CF1978",
+    "title": "Drafted 5 data requests",
+    "confidence": 0.92,
+    "data_keys": [
+      "draft_emails",
+      "provider_requirements",
+      "legal_basis",
+      "approval_status",
+      "estimated_response_time"
+    ],
+    "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+  }
+}

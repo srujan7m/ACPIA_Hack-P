@@ -1,0 +1,5 @@
+{
+  "voice_interaction_state": "idle",
+  "assistant_databases": "com.google.android.googlequicksearchbox/databases/assistant.db",
+  "shortcut_info": "[{\"id\":1,\"shortcut_id\":\"google_search\",\"short_label\":\"Search\"}]"
+}

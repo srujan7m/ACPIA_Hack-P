@@ -1,0 +1,32 @@
+{
+  "manufacturer": "Samsung",
+  "model": "SM-A546B",
+  "device": "a54x",
+  "androidVersion": "14",
+  "sdkLevel": 34,
+  "buildFingerprint": "samsung/a54xnsxx/a54x:14/UP1A.231005.007/A546BXXU4CXD1:user/release-keys",
+  "buildNumber": "UP1A.231005.007.A546BXXU4CXD1",
+  "securityPatch": "2026-07-05",
+  "bootloader": "BL-A546B-0003",
+  "hardware": "s5e8845",
+  "serialNo": "R5CX21JFZJH",
+  "basebandVersion": "A546BXXU4CXD1",
+  "kernelVersion": "5.15.137-android14-11-gce23a2a3e2d4",
+  "timezone": "Asia/Kolkata",
+  "locale": "en_IN",
+  "meminfo": "MemTotal: 8034688 kB\nMemFree: 2148352 kB\nMemAvailable: 4892160 kB",
+  "cpuinfo": "Processor : ARMv8 Processor rev 1 (v8l)\nprocessor : 0-5\nBogoMIPS : 48.00",
+  "uptime": "1234567",
+  "loadavg": "2.15 1.89 1.76 3/892 12345",
+  "usbDebugging": false,
+  "developerOptions": false,
+  "airplaneMode": false,
+  "isRooted": false,
+  "rootMethod": "none",
+  "rootDetectionDetails": [
+    "no su binary detected",
+    "no Magisk detected",
+    "build tags are release-keys"
+  ],
+  "isEncrypted": true
+}

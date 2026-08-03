@@ -1,0 +1,960 @@
+{
+  "registration": {
+    "1": {
+      "status": "OK",
+      "class": "DecisionAgent",
+      "module": "app.agents.decision"
+    },
+    "2": {
+      "status": "OK",
+      "class": "InvestigationPlannerAgent",
+      "module": "app.agents.control.investigation_planner"
+    },
+    "3": {
+      "status": "OK",
+      "class": "AgentRoutingAgent",
+      "module": "app.agents.control.agent_routing"
+    },
+    "4": {
+      "status": "OK",
+      "class": "EvidenceContextAgent",
+      "module": "app.agents.control.evidence_context"
+    },
+    "5": {
+      "status": "OK",
+      "class": "InvestigationStateAgent",
+      "module": "app.agents.control.investigation_state"
+    },
+    "6": {
+      "status": "OK",
+      "class": "VerificationAgent",
+      "module": "app.agents.control.verification"
+    },
+    "7": {
+      "status": "OK",
+      "class": "DeviceProfileAgent",
+      "module": "app.agents.foundational.device_profile"
+    },
+    "8": {
+      "status": "OK",
+      "class": "AppIntelAgent",
+      "module": "app.agents.foundational.app_intel"
+    },
+    "9": {
+      "status": "OK",
+      "class": "FileSystemAgent",
+      "module": "app.agents.foundational.file_system"
+    },
+    "10": {
+      "status": "OK",
+      "class": "MetadataForensicsAgent",
+      "module": "app.agents.foundational.metadata_forensics"
+    },
+    "11": {
+      "status": "OK",
+      "class": "HashIntegrityAgent",
+      "module": "app.agents.foundational.hash_integrity"
+    },
+    "12": {
+      "status": "OK",
+      "class": "SMSIntelAgent",
+      "module": "app.agents.foundational.sms_intel"
+    },
+    "13": {
+      "status": "OK",
+      "class": "CallIntelAgent",
+      "module": "app.agents.communication.call_intel"
+    },
+    "14": {
+      "status": "OK",
+      "class": "ContactsIntelAgent",
+      "module": "app.agents.foundational.contacts_intel"
+    },
+    "15": {
+      "status": "OK",
+      "class": "MessagingAppsAgent",
+      "module": "app.agents.communication.messaging_apps"
+    },
+    "16": {
+      "status": "OK",
+      "class": "ConversationAgent",
+      "module": "app.agents.communication.conversation"
+    },
+    "17": {
+      "status": "OK",
+      "class": "LanguageAgent",
+      "module": "app.agents.communication.language"
+    },
+    "18": {
+      "status": "OK",
+      "class": "EmailIntelAgent",
+      "module": "app.agents.communication.email_intel"
+    },
+    "19": {
+      "status": "OK",
+      "class": "ImageForensicsAgent",
+      "module": "app.agents.communication.image_forensics"
+    },
+    "20": {
+      "status": "OK",
+      "class": "OCRAgent",
+      "module": "app.agents.communication.ocr"
+    },
+    "21": {
+      "status": "OK",
+      "class": "VideoIntelAgent",
+      "module": "app.agents.communication.video_intel"
+    },
+    "22": {
+      "status": "OK",
+      "class": "AudioTranscriptionAgent",
+      "module": "app.agents.communication.audio_transcription"
+    },
+    "23": {
+      "status": "OK",
+      "class": "SpeakerAnalysisAgent",
+      "module": "app.agents.communication.speaker_analysis"
+    },
+    "24": {
+      "status": "OK",
+      "class": "SyntheticDetectorAgent",
+      "module": "app.agents.communication.synthetic_detector"
+    },
+    "25": {
+      "status": "OK",
+      "class": "BrowserAgent",
+      "module": "app.agents.communication.browser"
+    },
+    "26": {
+      "status": "OK",
+      "class": "SearchIntentAgent",
+      "module": "app.agents.communication.search_intent"
+    },
+    "27": {
+      "status": "OK",
+      "class": "LocationIntelAgent",
+      "module": "app.agents.communication.location_intel"
+    },
+    "28": {
+      "status": "OK",
+      "class": "ActivityPatternsAgent",
+      "module": "app.agents.communication.activity_patterns"
+    },
+    "29": {
+      "status": "OK",
+      "class": "EntityExtractionAgent",
+      "module": "app.agents.entity.entity_extraction"
+    },
+    "30": {
+      "status": "OK",
+      "class": "EntityResolutionAgent",
+      "module": "app.agents.entity.entity_resolution"
+    },
+    "31": {
+      "status": "OK",
+      "class": "RelationshipGraphAgent",
+      "module": "app.agents.entity.relationship_graph"
+    },
+    "32": {
+      "status": "OK",
+      "class": "CrossCorrelationAgent",
+      "module": "app.agents.pattern.cross_correlation"
+    },
+    "33": {
+      "status": "OK",
+      "class": "TimelineAgent",
+      "module": "app.agents.pattern.timeline"
+    },
+    "34": {
+      "status": "OK",
+      "class": "AnomalyDetectionAgent",
+      "module": "app.agents.pattern.anomaly_detection"
+    },
+    "35": {
+      "status": "OK",
+      "class": "RiskAssessmentAgent",
+      "module": "app.agents.reporting.risk_assessment"
+    },
+    "36": {
+      "status": "OK",
+      "class": "InvestigationGapsAgent",
+      "module": "app.agents.reporting.investigation_gaps"
+    },
+    "37": {
+      "status": "OK",
+      "class": "ReportGeneratorAgent",
+      "module": "app.agents.reporting.report_generator"
+    },
+    "38": {
+      "status": "OK",
+      "class": "SecurityAnalysisAgent",
+      "module": "app.agents.security.security_analysis"
+    },
+    "39": {
+      "status": "OK",
+      "class": "NetworkForensicsAgent",
+      "module": "app.agents.security.network_forensics"
+    },
+    "40": {
+      "status": "OK",
+      "class": "AppBehaviorAgent",
+      "module": "app.agents.security.system_logs"
+    },
+    "41": {
+      "status": "OK",
+      "class": "FinancialForensicsAgent",
+      "module": "app.agents.security.financial_forensics"
+    },
+    "42": {
+      "status": "OK",
+      "class": "DeletedEvidenceAgent",
+      "module": "app.agents.security.deleted_evidence"
+    },
+    "43": {
+      "status": "OK",
+      "class": "APKAnalysisAgent",
+      "module": "app.agents.security.apk_analysis"
+    },
+    "44": {
+      "status": "OK",
+      "class": "VoiceAssistantAgent",
+      "module": "app.agents.communication.voice_assistant"
+    },
+    "45": {
+      "status": "OK",
+      "class": "DataRequestsAgent",
+      "module": "app.agents.external.data_requests"
+    }
+  },
+  "prompts": {
+    "1": {
+      "file": "01_decision.md",
+      "exists": true,
+      "size": 1583
+    },
+    "7": {
+      "file": "foundational/07_device_profile.md",
+      "exists": true,
+      "size": 800
+    },
+    "8": {
+      "file": "foundational/08_app_intel.md",
+      "exists": true,
+      "size": 1145
+    },
+    "9": {
+      "file": "foundational/09_file_system.md",
+      "exists": true,
+      "size": 1240
+    },
+    "10": {
+      "file": "foundational/10_metadata_forensics.md",
+      "exists": true,
+      "size": 1173
+    },
+    "11": {
+      "file": "foundational/11_hash_integrity.md",
+      "exists": true,
+      "size": 1035
+    },
+    "12": {
+      "file": "foundational/12_sms_intel.md",
+      "exists": true,
+      "size": 1262
+    },
+    "14": {
+      "file": "foundational/14_contacts_intel.md",
+      "exists": true,
+      "size": 1151
+    },
+    "13": {
+      "file": "communication/13_call_intel.md",
+      "exists": true,
+      "size": 1099
+    },
+    "15": {
+      "file": "communication/15_messaging_apps.md",
+      "exists": true,
+      "size": 1326
+    },
+    "16": {
+      "file": "communication/16_conversation.md",
+      "exists": true,
+      "size": 1089
+    },
+    "17": {
+      "file": "communication/17_language.md",
+      "exists": true,
+      "size": 1190
+    },
+    "18": {
+      "file": "communication/18_email_intel.md",
+      "exists": true,
+      "size": 1122
+    },
+    "19": {
+      "file": "communication/19_image_forensics.md",
+      "exists": true,
+      "size": 1194
+    },
+    "20": {
+      "file": "communication/20_ocr.md",
+      "exists": true,
+      "size": 1007
+    },
+    "21": {
+      "file": "communication/21_video_intel.md",
+      "exists": true,
+      "size": 1139
+    },
+    "22": {
+      "file": "communication/22_audio_transcription.md",
+      "exists": true,
+      "size": 975
+    },
+    "23": {
+      "file": "communication/23_speaker_analysis.md",
+      "exists": true,
+      "size": 993
+    },
+    "24": {
+      "file": "communication/24_synthetic_detector.md",
+      "exists": true,
+      "size": 1166
+    },
+    "25": {
+      "file": "communication/25_browser.md",
+      "exists": true,
+      "size": 1068
+    },
+    "26": {
+      "file": "communication/26_search_intent.md",
+      "exists": true,
+      "size": 1157
+    },
+    "27": {
+      "file": "communication/27_location_intel.md",
+      "exists": true,
+      "size": 1132
+    },
+    "28": {
+      "file": "communication/28_activity_patterns.md",
+      "exists": true,
+      "size": 1048
+    },
+    "44": {
+      "file": "communication/44_voice_assistant.md",
+      "exists": true,
+      "size": 1064
+    },
+    "29": {
+      "file": "entity/29_entity_extraction.md",
+      "exists": true,
+      "size": 1200
+    },
+    "30": {
+      "file": "entity/30_entity_resolution.md",
+      "exists": true,
+      "size": 1099
+    },
+    "31": {
+      "file": "entity/31_relationship_graph.md",
+      "exists": true,
+      "size": 1075
+    },
+    "32": {
+      "file": "pattern/32_cross_correlation.md",
+      "exists": true,
+      "size": 1261
+    },
+    "33": {
+      "file": "pattern/33_timeline.md",
+      "exists": true,
+      "size": 1000
+    },
+    "34": {
+      "file": "pattern/34_anomaly_detection.md",
+      "exists": true,
+      "size": 1149
+    },
+    "35": {
+      "file": "reporting/35_risk_assessment.md",
+      "exists": true,
+      "size": 1438
+    },
+    "36": {
+      "file": "reporting/36_investigation_gaps.md",
+      "exists": true,
+      "size": 1275
+    },
+    "37": {
+      "file": "reporting/37_report_generator.md",
+      "exists": true,
+      "size": 1450
+    },
+    "38": {
+      "file": "security/38_security_analysis.md",
+      "exists": true,
+      "size": 1025
+    },
+    "39": {
+      "file": "security/39_network_forensics.md",
+      "exists": true,
+      "size": 1006
+    },
+    "40": {
+      "file": "security/40_system_logs.md",
+      "exists": true,
+      "size": 1315
+    },
+    "41": {
+      "file": "security/41_financial_forensics.md",
+      "exists": true,
+      "size": 1018
+    },
+    "42": {
+      "file": "security/42_deleted_evidence.md",
+      "exists": true,
+      "size": 1040
+    },
+    "43": {
+      "file": "security/43_apk_analysis.md",
+      "exists": true,
+      "size": 1193
+    },
+    "45": {
+      "file": "external/45_data_requests.md",
+      "exists": true,
+      "size": 1593
+    }
+  },
+  "nim_api": {
+    "status": "OK",
+    "response": "None"
+  },
+  "agent_tests": {
+    "1": {
+      "status": "ERROR",
+      "error": "Client error '404 Not Found' for url 'https://integrate.api.nvidia.com/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+      "traceback": "Traceback (most recent call last):\n  File \"E:\\HackP\\ai-platform\\test_agents.py\", line 228, in test_agent\n    finding = await asyncio.wait_for(agent.run(context), timeout=90)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Python314\\Lib\\asyncio\\tasks.py\", line 488, in "
+    },
+    "2": {
+      "status": "ERROR",
+      "error": "Unknown agent ID: 2. No prompt file mapped.",
+      "traceback": "Traceback (most recent call last):\n  File \"E:\\HackP\\ai-platform\\test_agents.py\", line 228, in test_agent\n    finding = await asyncio.wait_for(agent.run(context), timeout=90)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Python314\\Lib\\asyncio\\tasks.py\", line 488, in "
+    },
+    "3": {
+      "status": "ERROR",
+      "error": "Unknown agent ID: 3. No prompt file mapped.",
+      "traceback": "Traceback (most recent call last):\n  File \"E:\\HackP\\ai-platform\\test_agents.py\", line 228, in test_agent\n    finding = await asyncio.wait_for(agent.run(context), timeout=90)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Python314\\Lib\\asyncio\\tasks.py\", line 488, in "
+    },
+    "4": {
+      "status": "ERROR",
+      "error": "Unknown agent ID: 4. No prompt file mapped.",
+      "traceback": "Traceback (most recent call last):\n  File \"E:\\HackP\\ai-platform\\test_agents.py\", line 228, in test_agent\n    finding = await asyncio.wait_for(agent.run(context), timeout=90)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Python314\\Lib\\asyncio\\tasks.py\", line 488, in "
+    },
+    "5": {
+      "status": "OK",
+      "finding_id": "F-5-141F5D7F",
+      "title": "Progress: 0/45 agents completed",
+      "confidence": 1.0,
+      "data_keys": [
+        "investigation_id",
+        "status",
+        "progress",
+        "completed_tasks",
+        "pending_tasks"
+      ],
+      "model_version": "deterministic"
+    },
+    "6": {
+      "status": "ERROR",
+      "error": "Unknown agent ID: 6. No prompt file mapped.",
+      "traceback": "Traceback (most recent call last):\n  File \"E:\\HackP\\ai-platform\\test_agents.py\", line 228, in test_agent\n    finding = await asyncio.wait_for(agent.run(context), timeout=90)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Python314\\Lib\\asyncio\\tasks.py\", line 488, in "
+    },
+    "7": {
+      "status": "OK",
+      "finding_id": "F-7-C0979ACA",
+      "title": "Device: Galaxy S24",
+      "confidence": 0.96,
+      "data_keys": [
+        "device_info",
+        "root_status",
+        "developer_options",
+        "securityconcerns",
+        "confidence"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "8": {
+      "status": "OK",
+      "finding_id": "F-8-42E04C00",
+      "title": "Analyzed 2 apps",
+      "confidence": 0.88,
+      "data_keys": [
+        "total_apps",
+        "app_categories",
+        "suspicious_apps",
+        "recent_installs",
+        "hidden_apps"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "9": {
+      "status": "OK",
+      "finding_id": "F-9-E919CDFF",
+      "title": "File system analysis complete",
+      "confidence": 0.6,
+      "data_keys": [
+        "directory_tree",
+        "recent_files",
+        "hidden_files",
+        "suspicious_files",
+        "media_files"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "10": {
+      "status": "OK",
+      "finding_id": "F-10-B5FC5E45",
+      "title": "Metadata analysis complete",
+      "confidence": 0.92,
+      "data_keys": [
+        "metadata_summary",
+        "gps_locations",
+        "timeline",
+        "device_fingerprints",
+        "anomalies"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "11": {
+      "status": "OK",
+      "finding_id": "F-11-0F6C6065",
+      "title": "Evidence integrity verified",
+      "confidence": 0.95,
+      "data_keys": [
+        "raw_analysis"
+      ],
+      "model_version": "nvidia/nvidia-nemotron-nano-9b-v2"
+    },
+    "12": {
+      "status": "OK",
+      "finding_id": "F-12-98A5E985",
+      "title": "Analyzed 1 SMS messages",
+      "confidence": 0.1,
+      "data_keys": [
+        "total_messages",
+        "threat_level",
+        "threats",
+        "entities",
+        "conversation_threads"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "13": {
+      "status": "OK",
+      "finding_id": "F-13-7491FF44",
+      "title": "Call pattern analysis complete",
+      "confidence": 0.2,
+      "data_keys": [
+        "total_calls",
+        "call_patterns",
+        "suspicious_patterns",
+        "high_frequency_contacts",
+        "unusual_timing"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "14": {
+      "status": "OK",
+      "finding_id": "F-14-7D86EDB9",
+      "title": "Analyzed 1 contacts",
+      "confidence": 0.2,
+      "data_keys": [
+        "total_contacts",
+        "suspicious_contacts",
+        "recent_contacts",
+        "high_activity_contacts",
+        "unknown_numbers"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "15": {
+      "status": "OK",
+      "finding_id": "F-15-64A84E89",
+      "title": "Messaging apps analysis complete",
+      "confidence": 0.95,
+      "data_keys": [
+        "platforms_analyzed",
+        "total_messages",
+        "threat_level",
+        "grooming_indicators",
+        "media_shared"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "16": {
+      "status": "OK",
+      "finding_id": "F-16-9839BCCC",
+      "title": "Conversation analysis complete",
+      "confidence": 0.0,
+      "data_keys": [
+        "conversation_threads",
+        "tone_shifts",
+        "power_dynamics",
+        "topic_analysis",
+        "emotional_patterns"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "17": {
+      "status": "OK",
+      "finding_id": "F-17-3CCE135D",
+      "title": "Language analysis complete",
+      "confidence": 0.96,
+      "data_keys": [
+        "original_language",
+        "translated_text",
+        "cultural_notes",
+        "sentiment",
+        "code_switching"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "18": {
+      "status": "OK",
+      "finding_id": "F-18-C3F418AD",
+      "title": "Email analysis complete",
+      "confidence": 0.0,
+      "data_keys": [
+        "total_emails",
+        "suspicious_emails",
+        "authentication_results",
+        "attachment_analysis",
+        "url_analysis"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "19": {
+      "status": "ERROR",
+      "error": "Client error '404 Not Found' for url 'https://integrate.api.nvidia.com/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+      "traceback": "Traceback (most recent call last):\n  File \"E:\\HackP\\ai-platform\\test_agents.py\", line 228, in test_agent\n    finding = await asyncio.wait_for(agent.run(context), timeout=90)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Python314\\Lib\\asyncio\\tasks.py\", line 488, in "
+    },
+    "20": {
+      "status": "ERROR",
+      "error": "Client error '404 Not Found' for url 'https://integrate.api.nvidia.com/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+      "traceback": "Traceback (most recent call last):\n  File \"E:\\HackP\\ai-platform\\test_agents.py\", line 228, in test_agent\n    finding = await asyncio.wait_for(agent.run(context), timeout=90)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Python314\\Lib\\asyncio\\tasks.py\", line 488, in "
+    },
+    "21": {
+      "status": "ERROR",
+      "error": "Client error '404 Not Found' for url 'https://integrate.api.nvidia.com/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+      "traceback": "Traceback (most recent call last):\n  File \"E:\\HackP\\ai-platform\\test_agents.py\", line 228, in test_agent\n    finding = await asyncio.wait_for(agent.run(context), timeout=90)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Python314\\Lib\\asyncio\\tasks.py\", line 488, in "
+    },
+    "22": {
+      "status": "ERROR",
+      "error": "Client error '404 Not Found' for url 'https://integrate.api.nvidia.com/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+      "traceback": "Traceback (most recent call last):\n  File \"E:\\HackP\\ai-platform\\test_agents.py\", line 228, in test_agent\n    finding = await asyncio.wait_for(agent.run(context), timeout=90)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Python314\\Lib\\asyncio\\tasks.py\", line 488, in "
+    },
+    "23": {
+      "status": "ERROR",
+      "error": "Client error '404 Not Found' for url 'https://integrate.api.nvidia.com/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+      "traceback": "Traceback (most recent call last):\n  File \"E:\\HackP\\ai-platform\\test_agents.py\", line 228, in test_agent\n    finding = await asyncio.wait_for(agent.run(context), timeout=90)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Python314\\Lib\\asyncio\\tasks.py\", line 488, in "
+    },
+    "24": {
+      "status": "ERROR",
+      "error": "Client error '404 Not Found' for url 'https://integrate.api.nvidia.com/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+      "traceback": "Traceback (most recent call last):\n  File \"E:\\HackP\\ai-platform\\test_agents.py\", line 228, in test_agent\n    finding = await asyncio.wait_for(agent.run(context), timeout=90)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Python314\\Lib\\asyncio\\tasks.py\", line 488, in "
+    },
+    "25": {
+      "status": "OK",
+      "finding_id": "F-25-468EA2E5",
+      "title": "Browser analysis complete",
+      "confidence": 0.0,
+      "data_keys": [
+        "total_browsing_entries",
+        "website_categories",
+        "suspicious_sites",
+        "search_queries",
+        "download_history"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "26": {
+      "status": "OK",
+      "finding_id": "F-26-C4FF28E2",
+      "title": "Search intent analysis complete",
+      "confidence": 0.95,
+      "data_keys": [
+        "total_searches",
+        "concerning_searches",
+        "search_categories",
+        "search_patterns",
+        "entity_searches"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "27": {
+      "status": "OK",
+      "finding_id": "F-27-DA274117",
+      "title": "Location analysis complete",
+      "confidence": 0.2,
+      "data_keys": [
+        "total_locations",
+        "location_categories",
+        "frequent_locations",
+        "unusual_locations",
+        "location_patterns"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "28": {
+      "status": "OK",
+      "finding_id": "F-28-FB73DA80",
+      "title": "Activity pattern analysis complete",
+      "confidence": 0.8,
+      "data_keys": [
+        "raw_analysis"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "29": {
+      "status": "OK",
+      "finding_id": "F-29-506F24C9",
+      "title": "Extracted 0 entities",
+      "confidence": 0.0,
+      "data_keys": [
+        "entities",
+        "entity_count",
+        "high_confidence_entities",
+        "ambiguous_entities",
+        "source_agents"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "30": {
+      "status": "OK",
+      "finding_id": "F-30-1799DEDD",
+      "title": "Resolved to 0 canonical entities",
+      "confidence": 1.0,
+      "data_keys": [
+        "total_entities",
+        "merged_groups",
+        "canonical_entities",
+        "resolution_confidence",
+        "unresolved_ambiguities"
+      ],
+      "model_version": "nvidia/nemotron-3-super-120b-a12b"
+    },
+    "31": {
+      "status": "OK",
+      "finding_id": "F-31-CA1F8292",
+      "title": "Created 0 nodes, 0 edges",
+      "confidence": 0.0,
+      "data_keys": [
+        "nodes_created",
+        "edges_created",
+        "ontology_classes",
+        "high_confidence_relationships",
+        "relationship_patterns"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "32": {
+      "status": "OK",
+      "finding_id": "F-32-E5B65EFB",
+      "title": "Found 0 correlations",
+      "confidence": 0.0,
+      "data_keys": [
+        "correlations_found",
+        "temporal_correlations",
+        "entity_correlations",
+        "behavioral_correlations",
+        "contradictions"
+      ],
+      "model_version": "nvidia/nemotron-3-super-120b-a12b"
+    },
+    "33": {
+      "status": "OK",
+      "finding_id": "F-33-615438E5",
+      "title": "Timeline with 0 events",
+      "confidence": 0.0,
+      "data_keys": [
+        "total_events",
+        "timeline",
+        "event_gaps",
+        "event_clusters",
+        "critical_events"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "34": {
+      "status": "OK",
+      "finding_id": "F-34-3145DBA0",
+      "title": "Detected 0 anomalies",
+      "confidence": 1.0,
+      "data_keys": [
+        "total_anomalies",
+        "anomalies",
+        "anomaly_clusters",
+        "baseline_comparison",
+        "temporal_patterns"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "35": {
+      "status": "OK",
+      "finding_id": "F-35-47C5F4D0",
+      "title": "Risk Score: 0/100 (low)",
+      "confidence": 0.2,
+      "data_keys": [
+        "risk_score",
+        "risk_level",
+        "justification",
+        "immediate_actions",
+        "evidence_summary"
+      ],
+      "model_version": "nvidia/nemotron-3-super-120b-a12b"
+    },
+    "36": {
+      "status": "OK",
+      "finding_id": "F-36-CA5CBBC6",
+      "title": "Identified 1 gaps",
+      "confidence": 0.45,
+      "data_keys": [
+        "missing_evidence",
+        "external_data_needs",
+        "draft_emails",
+        "priority_ranking",
+        "legal_basis"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "37": {
+      "status": "OK",
+      "finding_id": "F-37-9FB4B4CE",
+      "title": "Investigation Report Generated",
+      "confidence": 0.1,
+      "data_keys": [
+        "report_id",
+        "report_type",
+        "sections",
+        "executive_summary",
+        "key_findings"
+      ],
+      "model_version": "nvidia/nemotron-3-super-120b-a12b"
+    },
+    "38": {
+      "status": "OK",
+      "finding_id": "F-38-50AA4D4A",
+      "title": "Security analysis complete",
+      "confidence": 0.92,
+      "data_keys": [
+        "device_security_status",
+        "root_status",
+        "security_apps",
+        "privacy_tools",
+        "developer_options"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "39": {
+      "status": "OK",
+      "finding_id": "F-39-F95E70DE",
+      "title": "Network forensics complete",
+      "confidence": 0.6,
+      "data_keys": [
+        "wifi_history",
+        "vpn_status",
+        "dns_queries",
+        "network_patterns",
+        "connected_devices"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "40": {
+      "status": "OK",
+      "finding_id": "F-40-7900D9C4",
+      "title": "App behavior analysis complete",
+      "confidence": 0.2,
+      "data_keys": [
+        "app_communication",
+        "background_apps",
+        "data_sharing",
+        "installation_timeline",
+        "hidden_apps"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "41": {
+      "status": "OK",
+      "finding_id": "F-41-726421B7",
+      "title": "Financial analysis complete",
+      "confidence": 0.3,
+      "data_keys": [
+        "total_transactions",
+        "financial_summary",
+        "suspicious_transactions",
+        "financial_contacts",
+        "transaction_patterns"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "42": {
+      "status": "OK",
+      "finding_id": "F-42-CEDD52D3",
+      "title": "Recovered 1 items",
+      "confidence": 0.7,
+      "data_keys": [
+        "recovered_items",
+        "recovery_sources",
+        "deletion_evidence",
+        "wipe_indicators",
+        "total_recovered"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "43": {
+      "status": "OK",
+      "finding_id": "F-43-8A24C605",
+      "title": "Analyzed 1 APKs",
+      "confidence": 0.92,
+      "data_keys": [
+        "total_apps",
+        "suspicious_apps",
+        "spyware_detected",
+        "hidden_apps",
+        "permission_analysis"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "44": {
+      "status": "OK",
+      "finding_id": "F-44-17248EAC",
+      "title": "Voice assistant analysis complete",
+      "confidence": 0.9,
+      "data_keys": [
+        "total_voice_commands",
+        "voice_commands",
+        "recordings_found",
+        "suspicious_patterns",
+        "entities_mentioned"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    },
+    "45": {
+      "status": "OK",
+      "finding_id": "F-45-C30022FE",
+      "title": "Drafted 5 data requests",
+      "confidence": 0.92,
+      "data_keys": [
+        "draft_emails",
+        "provider_requirements",
+        "legal_basis",
+        "approval_status",
+        "estimated_response_time"
+      ],
+      "model_version": "nvidia/nemotron-3-nano-30b-a3b"
+    }
+  }
+}

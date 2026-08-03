@@ -1,0 +1,13 @@
+{
+  "sim1_operator": "Jio",
+  "sim1_mccmnc": "405862",
+  "sim1_country": "in",
+  "sim1_serial": "8991405862000123456",
+  "imbp_i1": "",
+  "imei2": "",
+  "networkType": "NR_SA",
+  "signalStrength": "-78",
+  "dataRoaming": "0",
+  "sim2_operator": "Airtel",
+  "sim2_mccmnc": "40445"
+}

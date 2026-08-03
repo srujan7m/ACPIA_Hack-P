@@ -1,0 +1,127 @@
+[
+  {
+    "display_name": "Mom",
+    "phone_number": "+91 76543 21098",
+    "phone_type": 2
+  },
+  {
+    "display_name": "Dad",
+    "phone_number": "+91 65432 10987",
+    "phone_type": 2
+  },
+  {
+    "display_name": "Priya",
+    "phone_number": "+91 98765 43210",
+    "phone_type": 1
+  },
+  {
+    "display_name": "Rahul",
+    "phone_number": "+91 87654 32109",
+    "phone_type": 2
+  },
+  {
+    "display_name": "School Office",
+    "phone_number": "+91 43210 98765",
+    "phone_type": 1
+  },
+  {
+    "display_name": "Dr. Sharma",
+    "phone_number": "+91 12345 67890",
+    "phone_type": 3
+  },
+  {
+    "display_name": "Aunt Meera",
+    "phone_number": "+91 11111 22222",
+    "phone_type": 3
+  },
+  {
+    "display_name": "Uncle Raj",
+    "phone_number": "+91 33333 44444",
+    "phone_type": 1
+  },
+  {
+    "display_name": "Priya's Mom",
+    "phone_number": "+91 55555 66666",
+    "phone_type": 2
+  },
+  {
+    "display_name": "Rahul's Dad",
+    "phone_number": "+91 77777 88888",
+    "phone_type": 1
+  },
+  {
+    "display_name": "Tuition Sir",
+    "phone_number": "+91 99999 00000",
+    "phone_type": 3
+  },
+  {
+    "display_name": "Neighbour Aunty",
+    "phone_number": "+91 22222 33333",
+    "phone_type": 1
+  },
+  {
+    "display_name": "Bus Driver",
+    "phone_number": "+91 44444 55555",
+    "phone_type": 3
+  },
+  {
+    "display_name": "Cousin Amit",
+    "phone_number": "+91 66666 77777",
+    "phone_type": 1
+  },
+  {
+    "display_name": "Friend Sita",
+    "phone_number": "+91 88888 99999",
+    "phone_type": 1
+  },
+  {
+    "display_name": "Unknown +91 12345 67891",
+    "phone_number": "+91 12345 67891",
+    "phone_type": 1
+  },
+  {
+    "display_name": "+91 23456 78901",
+    "phone_number": "+91 23456 78901",
+    "phone_type": 1
+  },
+  {
+    "display_name": "+91 34567 89012",
+    "phone_number": "+91 34567 89012",
+    "phone_type": 1
+  },
+  {
+    "display_name": "+91 45678 90123",
+    "phone_number": "+91 45678 90123",
+    "phone_type": 3
+  },
+  {
+    "display_name": "+91 56789 01234",
+    "phone_number": "+91 56789 01234",
+    "phone_type": 1
+  },
+  {
+    "display_name": "Spam Call",
+    "phone_number": "+91 67890 12345",
+    "phone_type": 1
+  },
+  {
+    "display_name": "+91 78901 23456",
+    "phone_number": "+91 78901 23456",
+    "phone_type": 1
+  },
+  {
+    "display_name": "Insurance Agent",
+    "phone_number": "+91 89012 34567",
+    "phone_type": 2
+  },
+  {
+    "display_name": "+91 90123 45678",
+    "phone_number": "+91 90123 45678",
+    "phone_type": 3
+  },
+  {
+    "display_name": "Bank",
+    "phone_number": "+91 01234 56789",
+    "phone_type": 1
+  }
+]

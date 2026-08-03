@@ -1,0 +1,212 @@
+[
+  {
+    "lat": 28.618285236489807,
+    "lon": 77.21860357221938,
+    "accuracy": 18,
+    "timestamp": 1783833364474,
+    "provider": "network"
+  },
+  {
+    "lat": 28.62031712548768,
+    "lon": 77.19528228373524,
+    "accuracy": 16,
+    "timestamp": 1784106964474,
+    "provider": "gps"
+  },
+  {
+    "lat": 28.594007028904116,
+    "lon": 77.20702014818471,
+    "accuracy": 43,
+    "timestamp": 1784254564474,
+    "provider": "gps"
+  },
+  {
+    "lat": 28.603159049382242,
+    "lon": 77.21727823319516,
+    "accuracy": 49,
+    "timestamp": 1783199764474,
+    "provider": "gps"
+  },
+  {
+    "lat": 28.62139539680285,
+    "lon": 77.2259564417793,
+    "accuracy": 45,
+    "timestamp": 1783952164474,
+    "provider": "gps"
+  },
+  {
+    "lat": 28.61090555864417,
+    "lon": 77.21078249514842,
+    "accuracy": 46,
+    "timestamp": 1785208564474,
+    "provider": "gps"
+  },
+  {
+    "lat": 28.596756393474234,
+    "lon": 77.19563691156883,
+    "accuracy": 24,
+    "timestamp": 1783858564474,
+    "provider": "fused"
+  },
+  {
+    "lat": 28.630747701158707,
+    "lon": 77.20656613794695,
+    "accuracy": 34,
+    "timestamp": 1783649764474,
+    "provider": "fused"
+  },
+  {
+    "lat": 28.610000340766515,
+    "lon": 77.19988984772577,
+    "accuracy": 39,
+    "timestamp": 1784236564474,
+    "provider": "gps"
+  },
+  {
+    "lat": 28.617821466481644,
+    "lon": 77.2245769155717,
+    "accuracy": 25,
+    "timestamp": 1783912564474,
+    "provider": "gps"
+  },
+  {
+    "lat": 28.59755307546524,
+    "lon": 77.22747644408771,
+    "accuracy": 41,
+    "timestamp": 1784027764474,
+    "provider": "fused"
+  },
+  {
+    "lat": 28.626756849810338,
+    "lon": 77.21204987938411,
+    "accuracy": 16,
+    "timestamp": 1784229364474,
+    "provider": "fused"
+  },
+  {
+    "lat": 28.61158917617681,
+    "lon": 77.2001262628977,
+    "accuracy": 42,
+    "timestamp": 1784387764474,
+    "provider": "network"
+  },
+  {
+    "lat": 28.63266220944263,
+    "lon": 77.20780041579842,
+    "accuracy": 31,
+    "timestamp": 1784682964474,
+    "provider": "fused"
+  },
+  {
+    "lat": 28.598083995383302,
+    "lon": 77.19543299410635,
+    "accuracy": 31,
+    "timestamp": 1783628164474,
+    "provider": "network"
+  },
+  {
+    "lat": 28.62040334147966,
+    "lon": 77.20501809019255,
+    "accuracy": 40,
+    "timestamp": 1785446164474,
+    "provider": "gps"
+  },
+  {
+    "lat": 28.606480686286808,
+    "lon": 77.20193095145105,
+    "accuracy": 30,
+    "timestamp": 1783192564474,
+    "provider": "gps"
+  },
+  {
+    "lat": 28.620206415459325,
+    "lon": 77.21070374377429,
+    "accuracy": 31,
+    "timestamp": 1785474964474,
+    "provider": "fused"
+  },
+  {
+    "lat": 28.608371174366066,
+    "lon": 77.21925772616223,
+    "accuracy": 45,
+    "timestamp": 1784369764474,
+    "provider": "gps"
+  },
+  {
+    "lat": 28.604582249530917,
+    "lon": 77.19424052915802,
+    "accuracy": 23,
+    "timestamp": 1784294164474,
+    "provider": "network"
+  },
+  {
+    "lat": 28.598757043334505,
+    "lon": 77.22792587263287,
+    "accuracy": 43,
+    "timestamp": 1783397764474,
+    "provider": "fused"
+  },
+  {
+    "lat": 28.60023512655221,
+    "lon": 77.21103356028011,
+    "accuracy": 40,
+    "timestamp": 1784452564474,
+    "provider": "gps"
+  },
+  {
+    "lat": 28.63359028557581,
+    "lon": 77.22551719513937,
+    "accuracy": 34,
+    "timestamp": 1782980164474,
+    "provider": "fused"
+  },
+  {
+    "lat": 28.627185726950756,
+    "lon": 77.20893502018829,
+    "accuracy": 50,
+    "timestamp": 1784747764474,
+    "provider": "fused"
+  },
+  {
+    "lat": 28.60483699586853,
+    "lon": 77.22238895782307,
+    "accuracy": 35,
+    "timestamp": 1784927764474,
+    "provider": "fused"
+  },
+  {
+    "lat": 28.599685678739426,
+    "lon": 77.19662441483791,
+    "accuracy": 43,
+    "timestamp": 1784117764474,
+    "provider": "gps"
+  },
+  {
+    "lat": 28.628461077377146,
+    "lon": 77.20004989611289,
+    "accuracy": 31,
+    "timestamp": 1784661364474,
+    "provider": "network"
+  },
+  {
+    "lat": 28.626721978927424,
+    "lon": 77.20031355933132,
+    "accuracy": 24,
+    "timestamp": 1783271764474,
+    "provider": "fused"
+  },
+  {
+    "lat": 28.633856093329175,
+    "lon": 77.20858561386623,
+    "accuracy": 14,
+    "timestamp": 1784312164474,
+    "provider": "network"
+  },
+  {
+    "lat": 28.60770495766772,
+    "lon": 77.21107669668284,
+    "accuracy": 39,
+    "timestamp": 1784495764474,
+    "provider": "network"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "adb_enabled": 0,
+  "development_settings": 0,
+  "install_non_market_apps": 1,
+  "mock_location_allowed": 0,
+  "allow_mock_location": 0,
+  "accessibility_services_raw": "com.google.android.marvin.talkback/com.google.android.marvin.talkback.TalkBackService",
+  "accessibility_services": [
+    "com.google.android.marvin.talkback"
+  ],
+  "device_admin_apps": [
+    "com.samsung.android.mdm"
+  ],
+  "overlay_info": "",
+  "encryption_status": "encrypted",
+  "root_check": "clean"
+}

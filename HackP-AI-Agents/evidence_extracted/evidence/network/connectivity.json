@@ -1,0 +1,12 @@
+{
+  "is_connected": true,
+  "network_type": "WIFI",
+  "network_subtype": "",
+  "is_roaming": false,
+  "is_wifi": true,
+  "is_mobile": false,
+  "active_network": {
+    "has_internet": true,
+    "is_validated": true
+  }
+}

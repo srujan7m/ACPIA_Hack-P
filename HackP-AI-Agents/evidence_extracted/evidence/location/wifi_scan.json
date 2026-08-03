@@ -1,0 +1,42 @@
+[
+  {
+    "ssid": "HomeWiFi_5G",
+    "bssid": "AA:BB:CC:DD:EE:01",
+    "frequency": 5240,
+    "signal_level": -35,
+    "capabilities": "[WPA2-PSK-CCMP][ESS]",
+    "timestamp": 1785582964474
+  },
+  {
+    "ssid": "SchoolWiFi",
+    "bssid": "AA:BB:CC:DD:EE:02",
+    "frequency": 2437,
+    "signal_level": -55,
+    "capabilities": "[WPA2-EAP-CCMP][ESS]",
+    "timestamp": 1785582964474
+  },
+  {
+    "ssid": "Library_Free",
+    "bssid": "AA:BB:CC:DD:EE:03",
+    "frequency": 2412,
+    "signal_level": -60,
+    "capabilities": "[ESS]",
+    "timestamp": 1785582964474
+  },
+  {
+    "ssid": "Mall_Guest",
+    "bssid": "AA:BB:CC:DD:EE:04",
+    "frequency": 2447,
+    "signal_level": -45,
+    "capabilities": "[ESS]",
+    "timestamp": 1785410164474
+  },
+  {
+    "ssid": "Cafe_WiFi",
+    "bssid": "AA:BB:CC:DD:EE:05",
+    "frequency": 2462,
+    "signal_level": -50,
+    "capabilities": "[WPA2-PSK-CCMP][ESS]",
+    "timestamp": 1785323764474
+  }
+]

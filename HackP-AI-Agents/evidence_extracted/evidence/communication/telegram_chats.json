@@ -1,0 +1,167 @@
+[
+  {
+    "chat_id": 1001,
+    "chat_name": "School Friends Group",
+    "chat_type": "group",
+    "messages": [
+      {
+        "from": "Priya",
+        "text": "Hey everyone, project meeting tomorrow?",
+        "date": 1785392164474
+      },
+      {
+        "from": "You",
+        "text": "Yes, at 3 PM in library",
+        "date": 1785395764474
+      },
+      {
+        "from": "Rohit",
+        "text": "I'll bring the charts",
+        "date": 1785399364474
+      },
+      {
+        "from": "Priya",
+        "text": "Great, I have the report ready",
+        "date": 1785402964474
+      }
+    ]
+  },
+  {
+    "chat_id": 1002,
+    "chat_name": "Mom",
+    "chat_type": "private",
+    "messages": [
+      {
+        "from": "Mom",
+        "text": "Don't forget to come home before 6",
+        "date": 1785460564474
+      },
+      {
+        "from": "You",
+        "text": "Ok amma, coming by 5:30",
+        "date": 1785464164474
+      },
+      {
+        "from": "Mom",
+        "text": "I made your favorite dinner",
+        "date": 1785485764474
+      },
+      {
+        "from": "You",
+        "text": "Great! On my way",
+        "date": 1785489364474
+      }
+    ]
+  },
+  {
+    "chat_id": 1003,
+    "chat_name": "Unknown User 7823",
+    "chat_type": "private",
+    "messages": [
+      {
+        "from": "Unknown",
+        "text": "Hey, I saw your profile. You seem really cool",
+        "date": 1784690164474
+      },
+      {
+        "from": "You",
+        "text": "Thanks, who are you?",
+        "date": 1784693764474
+      },
+      {
+        "from": "Unknown",
+        "text": "Just someone who thinks you're special. What's your age?",
+        "date": 1784697364474
+      },
+      {
+        "from": "Unknown",
+        "text": "I'm 22, what about you?",
+        "date": 1784762164474
+      },
+      {
+        "from": "Unknown",
+        "text": "We should video call sometime, I'll show you something cool",
+        "date": 1784855764474
+      },
+      {
+        "from": "Unknown",
+        "text": "Don't tell your parents about us chatting, they won't understand",
+        "date": 1784949364474
+      },
+      {
+        "from": "Unknown",
+        "text": "I found a place we can meet. It's safe, trust me",
+        "date": 1785100564474
+      },
+      {
+        "from": "Unknown",
+        "text": "I got you a gift. Come collect it alone tomorrow",
+        "date": 1785266164474
+      },
+      {
+        "from": "You",
+        "text": "Ok, where?",
+        "date": 1785269764474
+      },
+      {
+        "from": "Unknown",
+        "text": "The park near your school. 4 PM. Delete this chat after",
+        "date": 1785273364474
+      }
+    ]
+  },
+  {
+    "chat_id": 1004,
+    "chat_name": "Tuition Batch",
+    "chat_type": "group",
+    "messages": [
+      {
+        "from": "Teacher",
+        "text": "Class test on Monday",
+        "date": 1785165364474
+      },
+      {
+        "from": "You",
+        "text": "Which chapters?",
+        "date": 1785168964474
+      },
+      {
+        "from": "Teacher",
+        "text": "Chapters 5-8",
+        "date": 1785172564474
+      },
+      {
+        "from": "Rohit",
+        "text": "Can we get extra time to study?",
+        "date": 1785176164474
+      }
+    ]
+  },
+  {
+    "chat_id": 1005,
+    "chat_name": "Unknown Contact 9921",
+    "chat_type": "private",
+    "messages": [
+      {
+        "from": "Unknown",
+        "text": "Hi, I'm from the coaching center",
+        "date": 1784243764474
+      },
+      {
+        "from": "Unknown",
+        "text": "Can you share your homework?",
+        "date": 1784247364474
+      },
+      {
+        "from": "Unknown",
+        "text": "I'll pay you for it",
+        "date": 1784337364474
+      },
+      {
+        "from": "Unknown",
+        "text": "Come to room 305 after class",
+        "date": 1785010564474
+      }
+    ]
+  }
+]

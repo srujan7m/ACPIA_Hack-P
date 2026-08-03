@@ -1,0 +1,10 @@
+{
+  "gps_providers": "passive,fused,gps",
+  "is_gps_enabled": true,
+  "is_network_enabled": true,
+  "last_known_gps": {
+    "lat": 28.6139,
+    "lon": 77.209,
+    "time": 1785579364483
+  }
+}

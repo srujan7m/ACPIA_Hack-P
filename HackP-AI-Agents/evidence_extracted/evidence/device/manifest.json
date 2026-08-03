@@ -1,0 +1,221 @@
+{
+  "checksums": {
+    "manifest": "a1b2c3d4e5f6789012345678901234567890abcdef1234567890abcdef12345678",
+    "totalHash": "f0e1d2c3b4a5968778695a4b3c2d1e0ff0e1d2c3b4a5968778695a4b3c2d1e0f"
+  },
+  "collectionSummary": {
+    "totalAudio": 2,
+    "totalCalls": 30,
+    "totalContacts": 25,
+    "totalDatabases": 0,
+    "totalDocuments": 0,
+    "totalFiles": 15,
+    "totalImages": 15,
+    "totalInstalledApps": 92,
+    "totalSms": 80,
+    "totalVideos": 0
+  },
+  "device": {
+    "androidVersion": "14",
+    "isEncrypted": true,
+    "isRooted": false,
+    "manufacturer": "Samsung",
+    "model": "SM-A546B"
+  },
+  "files": [
+    {
+      "category": "device",
+      "path": "evidence/device/info.json",
+      "sizeBytes": 3482,
+      "hashSha256": "hash_0000"
+    },
+    {
+      "category": "device",
+      "path": "evidence/device/sim.json",
+      "sizeBytes": 19220,
+      "hashSha256": "hash_0001"
+    },
+    {
+      "category": "device",
+      "path": "evidence/device/battery_stats.json",
+      "sizeBytes": 1889,
+      "hashSha256": "hash_0002"
+    },
+    {
+      "category": "communication",
+      "path": "evidence/communication/sms.json",
+      "sizeBytes": 18896,
+      "hashSha256": "hash_0003"
+    },
+    {
+      "category": "communication",
+      "path": "evidence/communication/calls.json",
+      "sizeBytes": 31869,
+      "hashSha256": "hash_0004"
+    },
+    {
+      "category": "communication",
+      "path": "evidence/communication/contacts.json",
+      "sizeBytes": 5507,
+      "hashSha256": "hash_0005"
+    },
+    {
+      "category": "device",
+      "path": "evidence/device/installed_apps.json",
+      "sizeBytes": 8411,
+      "hashSha256": "hash_0006"
+    },
+    {
+      "category": "device",
+      "path": "evidence/device/app_permissions.json",
+      "sizeBytes": 33234,
+      "hashSha256": "hash_0007"
+    },
+    {
+      "category": "device",
+      "path": "evidence/device/app_usage.json",
+      "sizeBytes": 5137,
+      "hashSha256": "hash_0008"
+    },
+    {
+      "category": "location",
+      "path": "evidence/location/location_services.json",
+      "sizeBytes": 18309,
+      "hashSha256": "hash_0009"
+    },
+    {
+      "category": "location",
+      "path": "evidence/location/wifi_scan.json",
+      "sizeBytes": 16618,
+      "hashSha256": "hash_0010"
+    },
+    {
+      "category": "location",
+      "path": "evidence/location/cell_info.json",
+      "sizeBytes": 8786,
+      "hashSha256": "hash_0011"
+    },
+    {
+      "category": "network",
+      "path": "evidence/network/connectivity.json",
+      "sizeBytes": 18513,
+      "hashSha256": "hash_0012"
+    },
+    {
+      "category": "wifi",
+      "path": "evidence/wifi/wifi_info.json",
+      "sizeBytes": 18136,
+      "hashSha256": "hash_0013"
+    },
+    {
+      "category": "bluetooth",
+      "path": "evidence/bluetooth/bluetooth_info.json",
+      "sizeBytes": 16939,
+      "hashSha256": "hash_0014"
+    },
+    {
+      "category": "network",
+      "path": "evidence/network/proc_net.json",
+      "sizeBytes": 1030,
+      "hashSha256": "hash_0015"
+    },
+    {
+      "category": "network",
+      "path": "evidence/network/network_usage.json",
+      "sizeBytes": 7410,
+      "hashSha256": "hash_0016"
+    },
+    {
+      "category": "device",
+      "path": "evidence/device/security_settings.json",
+      "sizeBytes": 11543,
+      "hashSha256": "hash_0017"
+    },
+    {
+      "category": "financial",
+      "path": "evidence/financial/summary.json",
+      "sizeBytes": 10004,
+      "hashSha256": "hash_0018"
+    },
+    {
+      "category": "logs",
+      "path": "evidence/logs/logcat.txt",
+      "sizeBytes": 29371,
+      "hashSha256": "hash_0019"
+    },
+    {
+      "category": "logs",
+      "path": "evidence/logs/event_log.txt",
+      "sizeBytes": 24333,
+      "hashSha256": "hash_0020"
+    },
+    {
+      "category": "logs",
+      "path": "evidence/logs/kernel_log.txt",
+      "sizeBytes": 11594,
+      "hashSha256": "hash_0021"
+    },
+    {
+      "category": "logs",
+      "path": "evidence/logs/proc_stat.txt",
+      "sizeBytes": 17221,
+      "hashSha256": "hash_0022"
+    },
+    {
+      "category": "notifications",
+      "path": "evidence/notifications/notifications.json",
+      "sizeBytes": 15579,
+      "hashSha256": "hash_0023"
+    },
+    {
+      "category": "clipboard",
+      "path": "evidence/clipboard/clipboard.json",
+      "sizeBytes": 31879,
+      "hashSha256": "hash_0024"
+    },
+    {
+      "category": "voice_assistant",
+      "path": "evidence/voice_assistant/google_assistant.json",
+      "sizeBytes": 11949,
+      "hashSha256": "hash_0025"
+    },
+    {
+      "category": "device",
+      "path": "evidence/device/manifest.json",
+      "sizeBytes": 34662,
+      "hashSha256": "hash_0026"
+    },
+    {
+      "category": "location",
+      "path": "evidence/location/location_history.json",
+      "sizeBytes": 2268,
+      "hashSha256": "hash_0027"
+    },
+    {
+      "category": "communication",
+      "path": "evidence/communication/telegram_chats.json",
+      "sizeBytes": 22568,
+      "hashSha256": "hash_0028"
+    },
+    {
+      "category": "communication",
+      "path": "evidence/communication/browser_history.json",
+      "sizeBytes": 5631,
+      "hashSha256": "hash_0029"
+    },
+    {
+      "category": "communication",
+      "path": "evidence/communication/email_export.json",
+      "sizeBytes": 9607,
+      "hashSha256": "hash_0030"
+    },
+    {
+      "category": "device",
+      "path": "evidence/device/photos.json",
+      "sizeBytes": 10202,
+      "hashSha256": "hash_0031"
+    }
+  ],
+  "ingestionTimestamp": "2026-08-01T12:30:00.000000Z",
+  "ingestorVersion": "1.0.0"
+}

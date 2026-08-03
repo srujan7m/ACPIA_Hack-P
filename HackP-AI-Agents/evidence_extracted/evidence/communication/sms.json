@@ -1,0 +1,562 @@
+[
+  {
+    "address": "9187654 32109",
+    "type": "sent",
+    "date": 1785191404473,
+    "body": "Good, went to the park",
+    "read": 0
+  },
+  {
+    "address": "9187654 32109",
+    "type": "sent",
+    "date": 1785514684473,
+    "body": "Rice and dal",
+    "read": 0
+  },
+  {
+    "address": "9187654 32109",
+    "type": "sent",
+    "date": 1785506044473,
+    "body": "I'll bring the notes tomorrow",
+    "read": 0
+  },
+  {
+    "address": "9165432 10987",
+    "type": "received",
+    "date": 1784821984473,
+    "body": "I'll bring the notes tomorrow",
+    "read": 1
+  },
+  {
+    "address": "9198765 43210",
+    "type": "sent",
+    "date": 1785180784473,
+    "body": "Got it in my bag",
+    "read": 0
+  },
+  {
+    "address": "9165432 10987",
+    "type": "received",
+    "date": 1785296404473,
+    "body": "Happy birthday! \ud83c\udf82",
+    "read": 1
+  },
+  {
+    "address": "9143210 98765",
+    "type": "received",
+    "date": 1785449224473,
+    "body": "Can I borrow your textbook?",
+    "read": 1
+  },
+  {
+    "address": "9121098 76543",
+    "type": "sent",
+    "date": 1784778664473,
+    "body": "The exam is next week",
+    "read": 0
+  },
+  {
+    "address": "9143210 98765",
+    "type": "sent",
+    "date": 1784955484473,
+    "body": "Mom said dinner at 8",
+    "read": 0
+  },
+  {
+    "address": "9154321 09876",
+    "type": "sent",
+    "date": 1784860804473,
+    "body": "I'll bring the notes tomorrow",
+    "read": 0
+  },
+  {
+    "address": "9121098 76543",
+    "type": "received",
+    "date": 1785004684473,
+    "body": "Can you help with science project?",
+    "read": 1
+  },
+  {
+    "address": "9154321 09876",
+    "type": "sent",
+    "date": 1783558204473,
+    "body": "Can I borrow your textbook?",
+    "read": 0
+  },
+  {
+    "address": "9165432 10987",
+    "type": "sent",
+    "date": 1783013584473,
+    "body": "Walking home from school",
+    "read": 0
+  },
+  {
+    "address": "9165432 10987",
+    "type": "received",
+    "date": 1785452884473,
+    "body": "Yeah, maths was tough",
+    "read": 1
+  },
+  {
+    "address": "9143210 98765",
+    "type": "received",
+    "date": 1783049344473,
+    "body": "Good, went to the park",
+    "read": 1
+  },
+  {
+    "address": "9143210 98765",
+    "type": "sent",
+    "date": 1783089664473,
+    "body": "Oh, which period?",
+    "read": 0
+  },
+  {
+    "address": "9121098 76543",
+    "type": "sent",
+    "date": 1783560664473,
+    "body": "How was your weekend?",
+    "read": 0
+  },
+  {
+    "address": "9154321 09876",
+    "type": "received",
+    "date": 1784914744473,
+    "body": "Rice and dal",
+    "read": 1
+  },
+  {
+    "address": "9176543 21098",
+    "type": "received",
+    "date": 1785301864473,
+    "body": "Ok I'll be home by 7",
+    "read": 1
+  },
+  {
+    "address": "9176543 21098",
+    "type": "sent",
+    "date": 1784518804473,
+    "body": "Got it in my bag",
+    "read": 0
+  },
+  {
+    "address": "9121098 76543",
+    "type": "received",
+    "date": 1783576744473,
+    "body": "Sounds great!",
+    "read": 1
+  },
+  {
+    "address": "9187654 32109",
+    "type": "received",
+    "date": 1784748184473,
+    "body": "Oh, which period?",
+    "read": 1
+  },
+  {
+    "address": "9132109 87654",
+    "type": "sent",
+    "date": 1783144924473,
+    "body": "Walking home from school",
+    "read": 0
+  },
+  {
+    "address": "9154321 09876",
+    "type": "sent",
+    "date": 1783825864473,
+    "body": "Did you submit the assignment?",
+    "read": 0
+  },
+  {
+    "address": "9154321 09876",
+    "type": "sent",
+    "date": 1785092644473,
+    "body": "7:30 AM from the main stop",
+    "read": 0
+  },
+  {
+    "address": "9198765 43210",
+    "type": "received",
+    "date": 1783056184473,
+    "body": "I have an umbrella",
+    "read": 1
+  },
+  {
+    "address": "9143210 98765",
+    "type": "received",
+    "date": 1783139464473,
+    "body": "Thanks, you're the best",
+    "read": 1
+  },
+  {
+    "address": "9187654 32109",
+    "type": "sent",
+    "date": 1784088244473,
+    "body": "I have an umbrella",
+    "read": 0
+  },
+  {
+    "address": "9176543 21098",
+    "type": "sent",
+    "date": 1784809564473,
+    "body": "Be careful, it's raining",
+    "read": 0
+  },
+  {
+    "address": "9132109 87654",
+    "type": "sent",
+    "date": 1784764864473,
+    "body": "Let's go to the mall this weekend",
+    "read": 0
+  },
+  {
+    "address": "9132109 87654",
+    "type": "received",
+    "date": 1785246244473,
+    "body": "Where are you now?",
+    "read": 1
+  },
+  {
+    "address": "9165432 10987",
+    "type": "sent",
+    "date": 1783970224473,
+    "body": "Mom said dinner at 8",
+    "read": 0
+  },
+  {
+    "address": "9165432 10987",
+    "type": "sent",
+    "date": 1783828864473,
+    "body": "Hey, how are you?",
+    "read": 0
+  },
+  {
+    "address": "9198765 43210",
+    "type": "sent",
+    "date": 1784697064473,
+    "body": "Mom said dinner at 8",
+    "read": 0
+  },
+  {
+    "address": "9187654 32109",
+    "type": "sent",
+    "date": 1784039344473,
+    "body": "Good, went to the park",
+    "read": 0
+  },
+  {
+    "address": "9176543 21098",
+    "type": "received",
+    "date": 1784387224473,
+    "body": "Thanks, you're the best",
+    "read": 1
+  },
+  {
+    "address": "9165432 10987",
+    "type": "sent",
+    "date": 1784392684473,
+    "body": "Happy birthday! \ud83c\udf82",
+    "read": 0
+  },
+  {
+    "address": "9132109 87654",
+    "type": "received",
+    "date": 1784513944473,
+    "body": "Yeah, maths was tough",
+    "read": 1
+  },
+  {
+    "address": "9143210 98765",
+    "type": "sent",
+    "date": 1784071684473,
+    "body": "Thanks, you're the best",
+    "read": 0
+  },
+  {
+    "address": "9121098 76543",
+    "type": "sent",
+    "date": 1784334784473,
+    "body": "Got it in my bag",
+    "read": 0
+  },
+  {
+    "address": "9165432 10987",
+    "type": "sent",
+    "date": 1785414124473,
+    "body": "Where are you now?",
+    "read": 0
+  },
+  {
+    "address": "9198765 43210",
+    "type": "sent",
+    "date": 1784248924473,
+    "body": "Thanks, you're the best",
+    "read": 0
+  },
+  {
+    "address": "9121098 76543",
+    "type": "sent",
+    "date": 1784521564473,
+    "body": "I know, studying hard",
+    "read": 0
+  },
+  {
+    "address": "9198765 43210",
+    "type": "received",
+    "date": 1784388844473,
+    "body": "How was your weekend?",
+    "read": 1
+  },
+  {
+    "address": "9121098 76543",
+    "type": "sent",
+    "date": 1782937744473,
+    "body": "Did you watch the match last night?",
+    "read": 0
+  },
+  {
+    "address": "9198765 43210",
+    "type": "sent",
+    "date": 1784002744473,
+    "body": "See you at tuition",
+    "read": 0
+  },
+  {
+    "address": "9121098 76543",
+    "type": "sent",
+    "date": 1783171264473,
+    "body": "Yeah, maths was tough",
+    "read": 0
+  },
+  {
+    "address": "9176543 21098",
+    "type": "sent",
+    "date": 1783223944473,
+    "body": "Can I borrow your textbook?",
+    "read": 0
+  },
+  {
+    "address": "9165432 10987",
+    "type": "received",
+    "date": 1783896784473,
+    "body": "Thanks a lot!",
+    "read": 1
+  },
+  {
+    "address": "9198765 43210",
+    "type": "sent",
+    "date": 1782999364473,
+    "body": "Don't forget to bring your ID card",
+    "read": 0
+  },
+  {
+    "address": "9154321 09876",
+    "type": "sent",
+    "date": 1784500324473,
+    "body": "See you at tuition",
+    "read": 0
+  },
+  {
+    "address": "9176543 21098",
+    "type": "received",
+    "date": 1783455304473,
+    "body": "Walking home from school",
+    "read": 1
+  },
+  {
+    "address": "9187654 32109",
+    "type": "sent",
+    "date": 1784082004473,
+    "body": "Walking home from school",
+    "read": 0
+  },
+  {
+    "address": "9165432 10987",
+    "type": "received",
+    "date": 1785352324473,
+    "body": "What time is the bus?",
+    "read": 1
+  },
+  {
+    "address": "9165432 10987",
+    "type": "received",
+    "date": 1783298644473,
+    "body": "Are you coming to the party?",
+    "read": 1
+  },
+  {
+    "address": "9154321 09876",
+    "type": "sent",
+    "date": 1783718104473,
+    "body": "Sounds great!",
+    "read": 0
+  },
+  {
+    "address": "9187654 32109",
+    "type": "sent",
+    "date": 1785294724473,
+    "body": "How was your weekend?",
+    "read": 0
+  },
+  {
+    "address": "9176543 21098",
+    "type": "received",
+    "date": 1784678464473,
+    "body": "Are you coming to the party?",
+    "read": 1
+  },
+  {
+    "address": "9165432 10987",
+    "type": "received",
+    "date": 1783089124473,
+    "body": "Did you submit the assignment?",
+    "read": 1
+  },
+  {
+    "address": "9198765 43210",
+    "type": "sent",
+    "date": 1784826544473,
+    "body": "The teacher is absent today",
+    "read": 0
+  },
+  {
+    "address": "9198765 43210",
+    "type": "sent",
+    "date": 1784858164473,
+    "body": "I found some nice photos of you",
+    "read": 0
+  },
+  {
+    "address": "9176543 21098",
+    "type": "received",
+    "date": 1785516664474,
+    "body": "I want to meet you this weekend, just us",
+    "read": 1
+  },
+  {
+    "address": "9187654 32109",
+    "type": "sent",
+    "date": 1783253884474,
+    "body": "I know a secret place we can meet",
+    "read": 0
+  },
+  {
+    "address": "9143210 98765",
+    "type": "sent",
+    "date": 1784769484474,
+    "body": "Don't add me on your main account",
+    "read": 0
+  },
+  {
+    "address": "9143210 98765",
+    "type": "sent",
+    "date": 1784937544474,
+    "body": "Let's video call tonight when everyone is asleep",
+    "read": 0
+  },
+  {
+    "address": "9187654 32109",
+    "type": "received",
+    "date": 1783529704474,
+    "body": "I want to meet you this weekend, just us",
+    "read": 1
+  },
+  {
+    "address": "9176543 21098",
+    "type": "sent",
+    "date": 1784423524474,
+    "body": "Your parents don't understand you like I do",
+    "read": 0
+  },
+  {
+    "address": "9198765 43210",
+    "type": "sent",
+    "date": 1783703224474,
+    "body": "I found some nice photos of you",
+    "read": 0
+  },
+  {
+    "address": "9165432 10987",
+    "type": "received",
+    "date": 1783219204474,
+    "body": "Your parents don't understand you like I do",
+    "read": 1
+  },
+  {
+    "address": "9198765 43210",
+    "type": "received",
+    "date": 1783037284474,
+    "body": "I'll be waiting at the usual spot",
+    "read": 1
+  },
+  {
+    "address": "9121098 76543",
+    "type": "received",
+    "date": 1785537004474,
+    "body": "You can tell me anything, I won't judge",
+    "read": 1
+  },
+  {
+    "address": "9165432 10987",
+    "type": "received",
+    "date": 1785363064474,
+    "body": "I found some nice photos of you",
+    "read": 1
+  },
+  {
+    "address": "9154321 09876",
+    "type": "received",
+    "date": 1783274344474,
+    "body": "You're special to me",
+    "read": 1
+  },
+  {
+    "address": "9143210 98765",
+    "type": "sent",
+    "date": 1783978024474,
+    "body": "Delete this message after reading",
+    "read": 0
+  },
+  {
+    "address": "9154321 09876",
+    "type": "sent",
+    "date": 1783528684474,
+    "body": "Delete this message after reading",
+    "read": 0
+  },
+  {
+    "address": "9143210 98765",
+    "type": "received",
+    "date": 1784467384474,
+    "body": "I'll pick you up from school tomorrow",
+    "read": 1
+  },
+  {
+    "address": "9165432 10987",
+    "type": "received",
+    "date": 1784132164474,
+    "body": "I got you a gift, come collect it alone",
+    "read": 1
+  },
+  {
+    "address": "9165432 10987",
+    "type": "received",
+    "date": 1783051084474,
+    "body": "Don't add me on your main account",
+    "read": 1
+  },
+  {
+    "address": "9143210 98765",
+    "type": "received",
+    "date": 1784753284474,
+    "body": "Delete this message after reading",
+    "read": 1
+  },
+  {
+    "address": "9132109 87654",
+    "type": "received",
+    "date": 1785185464474,
+    "body": "I sent you something special on Telegram",
+    "read": 1
+  }
+]

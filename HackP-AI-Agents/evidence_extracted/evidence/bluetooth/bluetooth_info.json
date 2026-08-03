@@ -1,0 +1,16 @@
+{
+  "available": true,
+  "is_enabled": true,
+  "adapter_name": "SM-A546B",
+  "adapter_address": "AA:BB:CC:DD:EE:F0",
+  "paired_devices": [
+    {
+      "name": "Galaxy Buds2",
+      "address": "11:22:33:44:55:66"
+    },
+    {
+      "name": "Mi Band 7",
+      "address": "77:88:99:AA:BB:CC"
+    }
+  ]
+}

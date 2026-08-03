@@ -1,0 +1,212 @@
+[
+  {
+    "phone_number": "9165432 10987",
+    "type": "missed",
+    "date": 1783703764474,
+    "duration_seconds": 0,
+    "contact_name": ""
+  },
+  {
+    "phone_number": "9176543 21098",
+    "type": "rejected",
+    "date": 1784463364474,
+    "duration_seconds": 0,
+    "contact_name": ""
+  },
+  {
+    "phone_number": "9154321 09876",
+    "type": "rejected",
+    "date": 1784996164474,
+    "duration_seconds": 0,
+    "contact_name": "Priya"
+  },
+  {
+    "phone_number": "9143210 98765",
+    "type": "missed",
+    "date": 1784301364474,
+    "duration_seconds": 0,
+    "contact_name": ""
+  },
+  {
+    "phone_number": "9165432 10987",
+    "type": "missed",
+    "date": 1783383364474,
+    "duration_seconds": 0,
+    "contact_name": ""
+  },
+  {
+    "phone_number": "9187654 32109",
+    "type": "rejected",
+    "date": 1784142964474,
+    "duration_seconds": 0,
+    "contact_name": ""
+  },
+  {
+    "phone_number": "9165432 10987",
+    "type": "rejected",
+    "date": 1784934964474,
+    "duration_seconds": 0,
+    "contact_name": ""
+  },
+  {
+    "phone_number": "9198765 43210",
+    "type": "incoming",
+    "date": 1784902564474,
+    "duration_seconds": 1251,
+    "contact_name": ""
+  },
+  {
+    "phone_number": "9121098 76543",
+    "type": "missed",
+    "date": 1783120564474,
+    "duration_seconds": 0,
+    "contact_name": ""
+  },
+  {
+    "phone_number": "9132109 87654",
+    "type": "missed",
+    "date": 1784499364474,
+    "duration_seconds": 0,
+    "contact_name": ""
+  },
+  {
+    "phone_number": "9198765 43210",
+    "type": "incoming",
+    "date": 1783440964474,
+    "duration_seconds": 448,
+    "contact_name": ""
+  },
+  {
+    "phone_number": "9121098 76543",
+    "type": "incoming",
+    "date": 1784067364474,
+    "duration_seconds": 1737,
+    "contact_name": ""
+  },
+  {
+    "phone_number": "9121098 76543",
+    "type": "outgoing",
+    "date": 1783350964474,
+    "duration_seconds": 1367,
+    "contact_name": "Priya"
+  },
+  {
+    "phone_number": "9143210 98765",
+    "type": "missed",
+    "date": 1783862164474,
+    "duration_seconds": 0,
+    "contact_name": "Dad"
+  },
+  {
+    "phone_number": "9121098 76543",
+    "type": "outgoing",
+    "date": 1783520164474,
+    "duration_seconds": 921,
+    "contact_name": "Mom"
+  },
+  {
+    "phone_number": "9165432 10987",
+    "type": "rejected",
+    "date": 1783430164474,
+    "duration_seconds": 0,
+    "contact_name": "Dad"
+  },
+  {
+    "phone_number": "9165432 10987",
+    "type": "rejected",
+    "date": 1784344564474,
+    "duration_seconds": 0,
+    "contact_name": ""
+  },
+  {
+    "phone_number": "9154321 09876",
+    "type": "outgoing",
+    "date": 1784834164474,
+    "duration_seconds": 654,
+    "contact_name": "Priya"
+  },
+  {
+    "phone_number": "9187654 32109",
+    "type": "outgoing",
+    "date": 1785190564474,
+    "duration_seconds": 784,
+    "contact_name": ""
+  },
+  {
+    "phone_number": "9176543 21098",
+    "type": "outgoing",
+    "date": 1785341764474,
+    "duration_seconds": 834,
+    "contact_name": "Mom"
+  },
+  {
+    "phone_number": "9121098 76543",
+    "type": "missed",
+    "date": 1785453364474,
+    "duration_seconds": 0,
+    "contact_name": "Dad"
+  },
+  {
+    "phone_number": "9132109 87654",
+    "type": "incoming",
+    "date": 1783185364474,
+    "duration_seconds": 976,
+    "contact_name": ""
+  },
+  {
+    "phone_number": "9143210 98765",
+    "type": "rejected",
+    "date": 1783444564474,
+    "duration_seconds": 0,
+    "contact_name": "Dad"
+  },
+  {
+    "phone_number": "9165432 10987",
+    "type": "missed",
+    "date": 1784927764474,
+    "duration_seconds": 0,
+    "contact_name": "Dad"
+  },
+  {
+    "phone_number": "9121098 76543",
+    "type": "incoming",
+    "date": 1784488564474,
+    "duration_seconds": 1369,
+    "contact_name": ""
+  },
+  {
+    "phone_number": "9132109 87654",
+    "type": "outgoing",
+    "date": 1783264564474,
+    "duration_seconds": 261,
+    "contact_name": "Priya"
+  },
+  {
+    "phone_number": "9198765 43210",
+    "type": "missed",
+    "date": 1784006164474,
+    "duration_seconds": 0,
+    "contact_name": ""
+  },
+  {
+    "phone_number": "9132109 87654",
+    "type": "outgoing",
+    "date": 1783178164474,
+    "duration_seconds": 372,
+    "contact_name": ""
+  },
+  {
+    "phone_number": "9154321 09876",
+    "type": "missed",
+    "date": 1784675764474,
+    "duration_seconds": 0,
+    "contact_name": "Dad"
+  },
+  {
+    "phone_number": "9143210 98765",
+    "type": "rejected",
+    "date": 1783444564474,
+    "duration_seconds": 0,
+    "contact_name": "Mom"
+  }
+]

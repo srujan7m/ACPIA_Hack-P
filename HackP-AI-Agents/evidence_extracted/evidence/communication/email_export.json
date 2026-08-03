@@ -1,0 +1,37 @@
+[
+  {
+    "from": "school@school.edu",
+    "to": "student@school.edu",
+    "subject": "Holiday Homework",
+    "date": 1785150964474,
+    "body": "Dear student, please complete chapters 5-8..."
+  },
+  {
+    "from": "newsletter@google.com",
+    "to": "student@gmail.com",
+    "subject": "Your weekly update",
+    "date": 1785323764474,
+    "body": "Here's what happened this week..."
+  },
+  {
+    "from": "noreply@instagram.com",
+    "to": "student@gmail.com",
+    "subject": "New login detected",
+    "date": 1785410164474,
+    "body": "A new login was detected from Chrome on Windows..."
+  },
+  {
+    "from": "promo@amazon.in",
+    "to": "student@gmail.com",
+    "subject": "Big Sale!",
+    "date": 1785496564474,
+    "body": "Check out our amazing deals..."
+  },
+  {
+    "from": "security@whatsapp.com",
+    "to": "student@gmail.com",
+    "subject": "WhatsApp Code",
+    "date": 1785582964474,
+    "body": "Your WhatsApp code: 482-931. Do not share..."
+  }
+]

@@ -1,0 +1,830 @@
+[
+  {
+    "package_name": "com.whatsapp",
+    "version_name": "2.24.25.78",
+    "version_code": 242578000,
+    "is_system_app": false,
+    "is_enabled": true,
+    "requested_permissions": [
+      "READ_CONTACTS",
+      "READ_SMS",
+      "CAMERA",
+      "RECORD_AUDIO",
+      "ACCESS_FINE_LOCATION"
+    ]
+  },
+  {
+    "package_name": "com.instagram.android",
+    "version_name": "312.0.0.45.109",
+    "version_code": 3120045109,
+    "is_system_app": false,
+    "is_enabled": true,
+    "requested_permissions": [
+      "CAMERA",
+      "READ_CONTACTS",
+      "ACCESS_FINE_LOCATION"
+    ]
+  },
+  {
+    "package_name": "com.facebook.katana",
+    "version_name": "495.0.0.0.69",
+    "version_code": 495000069,
+    "is_system_app": false,
+    "is_enabled": true,
+    "requested_permissions": [
+      "READ_CONTACTS",
+      "ACCESS_FINE_LOCATION"
+    ]
+  },
+  {
+    "package_name": "org.telegram.messenger",
+    "version_name": "11.2.3",
+    "version_code": 51123,
+    "is_system_app": false,
+    "is_enabled": true,
+    "requested_permissions": [
+      "READ_CONTACTS",
+      "CAMERA",
+      "RECORD_AUDIO"
+    ]
+  },
+  {
+    "package_name": "com.snapchat.android",
+    "version_name": "12.56.0.43",
+    "version_code": 1256043,
+    "is_system_app": false,
+    "is_enabled": true,
+    "requested_permissions": [
+      "CAMERA",
+      "READ_CONTACTS",
+      "ACCESS_FINE_LOCATION"
+    ]
+  },
+  {
+    "package_name": "com.spotify.music",
+    "version_name": "9.0.2.574",
+    "version_code": 9002574,
+    "is_system_app": false,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.google.android.youtube",
+    "version_name": "19.29.37",
+    "version_code": 192937000,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.google.android.gmail",
+    "version_name": "2024.07.07.646635759",
+    "version_code": 20240707,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": [
+      "READ_CONTACTS"
+    ]
+  },
+  {
+    "package_name": "com.google.android.maps",
+    "version_name": "24.28.04",
+    "version_code": 242804000,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": [
+      "ACCESS_FINE_LOCATION"
+    ]
+  },
+  {
+    "package_name": "com.android.chrome",
+    "version_name": "127.0.6533.72",
+    "version_code": 653307200,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.vending",
+    "version_name": "41.2.21-31",
+    "version_code": 84122131,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.samsung.android.camera",
+    "version_name": "14.0.0.99",
+    "version_code": 140000990,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": [
+      "CAMERA",
+      "RECORD_AUDIO"
+    ]
+  },
+  {
+    "package_name": "com.samsung.android.gallery",
+    "version_name": "14.0.0.55",
+    "version_code": 140000550,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": [
+      "READ_EXTERNAL_STORAGE"
+    ]
+  },
+  {
+    "package_name": "com.samsung.android.messaging",
+    "version_name": "15.0.25.15",
+    "version_code": 1502500015,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": [
+      "READ_SMS",
+      "SEND_SMS",
+      "READ_CONTACTS"
+    ]
+  },
+  {
+    "package_name": "com.samsung.android.phone",
+    "version_name": "15.0.25.10",
+    "version_code": 1502500010,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": [
+      "READ_CONTACTS",
+      "CALL_PHONE"
+    ]
+  },
+  {
+    "package_name": "com.android.settings",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.samsung.android.calendar",
+    "version_name": "14.0.0.33",
+    "version_code": 140000330,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": [
+      "READ_CALENDAR"
+    ]
+  },
+  {
+    "package_name": "com.samsung.android.clock",
+    "version_name": "14.0.0.21",
+    "version_code": 140000210,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.sec.android.app.sbrowser",
+    "version_name": "25.0.0.35",
+    "version_code": 250000350,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.samsung.android.myfile",
+    "version_name": "15.0.0.27",
+    "version_code": 150000270,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": [
+      "READ_EXTERNAL_STORAGE"
+    ]
+  },
+  {
+    "package_name": "com\u9690\u85cf\u6587\u4ef6\u7ba1\u7406\u5668",
+    "version_name": "3.2.1",
+    "version_code": 321,
+    "is_system_app": false,
+    "is_enabled": true,
+    "requested_permissions": [
+      "READ_EXTERNAL_STORAGE",
+      "WRITE_EXTERNAL_STORAGE",
+      "READ_CONTACTS"
+    ]
+  },
+  {
+    "package_name": "com.shredder.secure",
+    "version_name": "2.1.0",
+    "version_code": 210,
+    "is_system_app": false,
+    "is_enabled": true,
+    "requested_permissions": [
+      "READ_EXTERNAL_STORAGE",
+      "WRITE_EXTERNAL_STORAGE"
+    ]
+  },
+  {
+    "package_name": "com.vpn.turbo",
+    "version_name": "5.8.2",
+    "version_code": 582,
+    "is_system_app": false,
+    "is_enabled": true,
+    "requested_permissions": [
+      "INTERNET",
+      "ACCESS_NETWORK_STATE"
+    ]
+  },
+  {
+    "package_name": "com.fakegps.location",
+    "version_name": "2.0.1",
+    "version_code": 201,
+    "is_system_app": false,
+    "is_enabled": true,
+    "requested_permissions": [
+      "ACCESS_FINE_LOCATION",
+      "ACCESS_MOCK_LOCATION"
+    ]
+  },
+  {
+    "package_name": "com.wipe.data.master",
+    "version_name": "4.0.3",
+    "version_code": 403,
+    "is_system_app": false,
+    "is_enabled": true,
+    "requested_permissions": [
+      "READ_EXTERNAL_STORAGE",
+      "WRITE_EXTERNAL_STORAGE"
+    ]
+  },
+  {
+    "package_name": "com.android.systemui",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.launcher",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.google.android.gms",
+    "version_name": "24.28.31",
+    "version_code": 242831000,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": [
+      "ACCESS_FINE_LOCATION",
+      "READ_CONTACTS"
+    ]
+  },
+  {
+    "package_name": "com.google.android.gsf",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.bluetooth",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.phone",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.calendar",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.calculator2",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.deskclock",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.camera2",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.contacts",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.dialer",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.providers.downloads.ui",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.filemanager",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.documentsui",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.storagemanager",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.htmlviewer",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.printspooler",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.wallpaper",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.wallpapercropper",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.nfc",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.se",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.emergency",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.captiveportallogin",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.networkstack",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.networkstack.tethering",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.ext.services",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.providers.telephony",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.providers.calendar",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.providers.media",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.providers.downloads",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.cellbroadcastservice",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.cellbroadcastreceiver",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.packageinstaller",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.permissioncontroller",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.vpndialogs",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.managedprovisioning",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.provision",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.internal.systemui.navbar",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.keychain",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.shell",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.inputmethod.latin",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.server.telecom",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.traceur",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.hotspot2.osul",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.stk",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.dynsystem",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.wifi.resources",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.wifi.dialog",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.wifi.quietmode",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.wifi.policy",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.wifi.tsmanager",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.wifi",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.internal.vibrator",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.providers.blockednumber",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.cameraextension",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.apps.systemui.duikit",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.location.fused",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.server.am",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.server.pm",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.server.connectivity",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.server.wm",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.server.power",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.server.net",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.server.audio",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.server.appop",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.server.notification",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.server.alarm",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.server.job",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.server.devicepolicy",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  },
+  {
+    "package_name": "com.android.server.midi",
+    "version_name": "14",
+    "version_code": 34,
+    "is_system_app": true,
+    "is_enabled": true,
+    "requested_permissions": []
+  }
+]

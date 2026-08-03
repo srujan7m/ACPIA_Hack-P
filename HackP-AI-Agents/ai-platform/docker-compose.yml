@@ -1,0 +1,80 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: acpia
+      POSTGRES_USER: acpia
+      POSTGRES_PASSWORD: acpia_secret
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  mongodb:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodata:/data/db
+
+  neo4j:
+    image: neo4j:5-community
+    environment:
+      NEO4J_AUTH: neo4j/acpia_secret
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    volumes:
+      - neo4jdata:/data
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redisdata:/data
+
+  minio:
+    image: minio/minio
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - miniodata:/data
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - POSTGRES_HOST=postgres
+      - MONGO_HOST=mongodb
+      - NEO4J_URI=bolt://neo4j:7687
+      - VECTOR_URL=${VECTOR_URL}
+      - VECTOR_TOKEN=${VECTOR_TOKEN}
+      - REDIS_HOST=redis
+      - MINIO_ENDPOINT=minio:9000
+      - NIM_API_KEY=${NIM_API_KEY}
+    depends_on:
+      - postgres
+      - mongodb
+      - neo4j
+      - redis
+      - minio
+    volumes:
+      - ./app:/app/app
+      - ./frontend:/app/frontend
+      - ./prompts:/app/prompts
+
+volumes:
+  pgdata:
+  mongodata:
+  neo4jdata:
+  redisdata:
+  miniodata:

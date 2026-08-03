@@ -1,0 +1,4 @@
+{
+  "usage_stats": "Permission Denial: can't dump UsageStatsService from pid=12345, uid=10230 due to missing android.permission.DUMP permission",
+  "battery_stats": "Permission Denial: can't dump BatteryStatsService from pid=12346, uid=10230 due to missing android.permission.DUMP permission"
+}
